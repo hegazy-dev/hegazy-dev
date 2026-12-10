@@ -140,6 +140,12 @@ My journey is driven by a passion for mobile development, problem-solving, and b
         <img src="https://github-stats-extended.vercel.app/api/pin/?username=hegazy-dev&repo=movies-app&theme=dark" alt="movies-app" />
       </a>
     </td>
+	  <td align="center" width="50%">
+      <a href="https://github.com/hegazy-dev/evently">
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=hegazy-dev&repo=evently&theme=dark" alt="CP-Templates" />
+      </a>
+    </td>
+	  </tr>
 </table>
 
 <!-- REPOS-END -->
