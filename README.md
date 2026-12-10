@@ -99,13 +99,13 @@ My journey is driven by a passion for mobile development, problem-solving, and b
 
 <div align="center">
 	<a href="https://git.io/streak-stats">
-		<img src="https://github-readme-streak-stats.herokuapp.com?user=hegazy-dev&theme=meta-dark&hide_border=true" alt="GitHub Streak"/>
+		<img src="https://github-readme-streak-stats.herokuapp.com?user=hegazy-dev&theme=dark&hide_border=true" alt="GitHub Streak"/>
 	</a>  
 	<br/>
 	<br/>
 	<br/>
-  <img src="https://github-stats-extended.vercel.app/api?username=hegazy-dev&show_icons=true&theme=tokyonight&rank_icon=github" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hegazy-dev&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=hegazy-dev&show_icons=true&theme=dark&rank_icon=github" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hegazy-dev&layout=compact&theme=dark" alt="Top Languages" />
 </div>
 
 <br/>
@@ -123,7 +123,7 @@ My journey is driven by a passion for mobile development, problem-solving, and b
 <br/>
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&animation=grow_out_in&quoteCategory=programming" alt="Quote"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula&animation=grow_out_in&quoteCategory=programming" alt="Quote"/>
 </div>
 
 
@@ -137,7 +137,7 @@ My journey is driven by a passion for mobile development, problem-solving, and b
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/hegazy-dev/movies-app">
-        <img src="https://github-stats-extended.vercel.app/api/pin/?username=hegazy-dev&repo=movies-app&theme=gotham" alt="movies-app" />
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=hegazy-dev&repo=movies-app&theme=dark" alt="movies-app" />
       </a>
     </td>
 </table>
